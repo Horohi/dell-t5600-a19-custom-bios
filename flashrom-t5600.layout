@@ -1,0 +1,9 @@
+00000000:00000fff fd
+00001000:00001fff pdr
+00002000:00005fff gbe
+00006000:005fffff me
+00600000:0063ffff nvram
+00640000:0065ffff vol1_resv
+00660000:00a9ffff vol2_main
+00aa0000:00abffff vol3_fit
+00ac0000:00bfffff vol4_pei

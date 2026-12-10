@@ -1,0 +1,15 @@
+build/
+out/
+__pycache__/
+*.py[cod]
+*.o
+*.obj
+*.elf
+*.raw
+*.efi
+*.lib
+*.bmp
+*.bin
+*.efivar
+SHA256SUMS
+verify_report*.txt
